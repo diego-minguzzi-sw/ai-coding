@@ -1,11 +1,11 @@
 ---
 name: 'C++ header files coding guidelines'
-applyTo: 
-  - "**/*.h"  
-  - "**/*.hpp"  
+applyTo:
+  - "**/*.h"
+  - "**/*.hpp"
 paths:
   - "**/*.h"
-  - "**/*.hpp"  
+  - "**/*.hpp"
 ---
 # C++ coding standards for header files
 - Use 2 spaces for indentation. Always indent using spaces, no tabs.
@@ -39,7 +39,9 @@ paths:
 
 - initialize class data members of built-in types (int, float, uint32_t, etc.) using curly braces
 
-- Specify ```c++ explicit ``` in front of every constructor, except the default, copy or move constructor.
+- do not initialize class data members of custom types using empty curly braces, use curly braces of a non default constructor must be called.
+
+- Specify ```c++ explicit ``` in front of every constructor, except the default, copy or move constructor. This is MANDATORY.
 
 - If you add a method of a function, and you add or revise its comment in the header, do not include implementation details in the comment.  Describe only what the function or method does.
 
