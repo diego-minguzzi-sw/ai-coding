@@ -41,6 +41,8 @@ paths:
 
 - Specify ```c++ explicit ``` in front of every constructor, except the default, copy or move constructor.
 
+- If you add a method of a function, and you add or revise its comment in the header, do not include implementation details in the comment.  Describe only what the function or method does.
+
 Example of the rules above.
 
 ```c++

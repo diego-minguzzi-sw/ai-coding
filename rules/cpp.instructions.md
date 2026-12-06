@@ -60,6 +60,9 @@ paths:
 
 - In switch case constructors handling enumerations, there must be no ```c++ default: ``` . Rather, all enumerators must be handled.
   So, the compiler can raise a warning in case a new enumerator is added but it is not handled in the switch case.
+  
+  
+- If you add a method of a function, and you add or revise its comment in the cpp file, do not include implementation details.  Describe only what the function or method does, and the meaning of the parameters.  
 
 
 Example of the rules above.
